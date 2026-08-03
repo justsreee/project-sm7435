@@ -1,2 +1,2 @@
-# project-sm7435
+# project-garnet
 
